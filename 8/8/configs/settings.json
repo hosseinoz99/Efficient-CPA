@@ -1,0 +1,22 @@
+{
+  "points_per_trace": 10000,
+  "traces_per_file": 10000,
+  "num_files": 100,
+  "block_size": 512,
+  "byte_index_1based": 2,
+  "schedule_traces": [
+    1000,
+    2000,
+    5000,
+    10000,
+    20000,
+    50000,
+    100000,
+    200000,
+    500000,
+    1000000
+  ],
+  "plots_dir": "outputs/figs",
+  "outputs_dir": "outputs",
+  "save_intermediate": false
+}
